@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T07:26:08+00:00",
+  "generated_at": "2026-11-30T08:20:47+00:00",
   "disclaimer": "자동 추출값은 미검증 후보로, 기존 매체 DB를 수정하지 않습니다.",
   "summary": {
-    "total": 154,
-    "pending": 153,
+    "total": 162,
+    "pending": 161,
     "reviewed": 1
   },
   "items": [
@@ -23,7 +23,8 @@
       "first_seen": "2026-11-06T01:19:13+00:00",
       "last_seen": "2026-11-29T07:26:08+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-3596d9b1799a7cb2332c",
@@ -43,7 +44,8 @@
       "first_seen": "2026-11-29T07:26:08+00:00",
       "last_seen": "2026-11-29T07:26:08+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-4cf7d7abff5afa58364c",
@@ -84,6 +86,26 @@
       "not_observed_again": true
     },
     {
+      "id": "review-79e7e6a661b36299ec22",
+      "media_id": "gcar",
+      "media_name": "G car (지카)",
+      "field": "rates",
+      "added": [
+        "CPM 5,000원",
+        "CPM 7,000원",
+        "CPP 1",
+        "최소 집행 금액: 1,000,000원"
+      ],
+      "no_longer_detected": [],
+      "source_url": "https://adrop.io/ko/adnote/kit/01K8A9RZ4YBPPGH04SC184BY30",
+      "verification": "unverified_extraction",
+      "status": "pending",
+      "first_seen": "2026-11-30T08:20:47+00:00",
+      "last_seen": "2026-11-30T08:20:47+00:00",
+      "reviewed_at": "",
+      "review_note": ""
+    },
+    {
       "id": "review-85dd3f47009d04dc7212",
       "media_id": "gcar",
       "media_name": "G car (지카)",
@@ -96,10 +118,9 @@
       "verification": "unverified_extraction",
       "status": "pending",
       "first_seen": "2026-11-08T01:14:14+00:00",
-      "last_seen": "2026-11-23T01:25:13+00:00",
+      "last_seen": "2026-11-30T08:20:47+00:00",
       "reviewed_at": "",
-      "review_note": "",
-      "not_observed_again": true
+      "review_note": ""
     },
     {
       "id": "review-8a8f42b221dcdd15dccd",
@@ -368,7 +389,8 @@
       "first_seen": "2026-10-30T01:08:16+00:00",
       "last_seen": "2026-11-29T07:26:08+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-297b8f06243b9e4f12d8",
@@ -401,10 +423,9 @@
       "verification": "unverified_extraction",
       "status": "pending",
       "first_seen": "2026-11-01T01:17:41+00:00",
-      "last_seen": "2026-11-27T01:30:07+00:00",
+      "last_seen": "2026-11-30T08:20:47+00:00",
       "reviewed_at": "",
-      "review_note": "",
-      "not_observed_again": true
+      "review_note": ""
     },
     {
       "id": "review-4606e272aec90685560c",
@@ -477,7 +498,8 @@
       "first_seen": "2026-11-18T01:27:03+00:00",
       "last_seen": "2026-11-29T07:26:08+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-a871e171b18a0f4926d2",
@@ -494,7 +516,8 @@
       "first_seen": "2026-10-31T01:06:24+00:00",
       "last_seen": "2026-11-29T07:26:08+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-b13fc46269951933ab08",
@@ -676,6 +699,24 @@
       "not_observed_again": true
     },
     {
+      "id": "review-70d9b4b6c17745665d87",
+      "media_id": "spoontime",
+      "media_name": "스푼타임",
+      "field": "products",
+      "added": [
+        "네이티브",
+        "배너"
+      ],
+      "no_longer_detected": [],
+      "source_url": "https://adrop.io/ko/adnote/kit/01JVTVQ64FY5KZ7AP1HKGEP685",
+      "verification": "unverified_extraction",
+      "status": "pending",
+      "first_seen": "2026-11-30T08:20:47+00:00",
+      "last_seen": "2026-11-30T08:20:47+00:00",
+      "reviewed_at": "",
+      "review_note": ""
+    },
+    {
       "id": "review-d60047e5b5eed3205d3c",
       "media_id": "spoontime",
       "media_name": "스푼타임",
@@ -690,6 +731,24 @@
       "status": "pending",
       "first_seen": "2026-10-29T09:27:14+00:00",
       "last_seen": "2026-11-29T07:26:08+00:00",
+      "reviewed_at": "",
+      "review_note": "",
+      "not_observed_again": true
+    },
+    {
+      "id": "review-edda6bacd6f0fdf995b5",
+      "media_id": "sinor",
+      "media_name": "시놀 Sinor",
+      "field": "contacts",
+      "added": [],
+      "no_longer_detected": [
+        "contact@adrop.io"
+      ],
+      "source_url": "https://adrop.io/ko/adnote/kit/01KHAQVE0XG8XQAK8AG29Y7K7D",
+      "verification": "unverified_extraction",
+      "status": "pending",
+      "first_seen": "2026-11-30T08:20:47+00:00",
+      "last_seen": "2026-11-30T08:20:47+00:00",
       "reviewed_at": "",
       "review_note": ""
     },
@@ -709,7 +768,8 @@
       "first_seen": "2026-11-29T07:26:08+00:00",
       "last_seen": "2026-11-29T07:26:08+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-924251c143d6907a709d",
@@ -761,10 +821,9 @@
       "verification": "unverified_extraction",
       "status": "pending",
       "first_seen": "2026-11-09T01:17:54+00:00",
-      "last_seen": "2026-11-20T01:17:25+00:00",
+      "last_seen": "2026-11-30T08:20:47+00:00",
       "reviewed_at": "",
-      "review_note": "",
-      "not_observed_again": true
+      "review_note": ""
     },
     {
       "id": "review-219e4266d6f39a909956",
@@ -892,7 +951,8 @@
       "first_seen": "2026-11-08T01:14:14+00:00",
       "last_seen": "2026-11-29T07:26:08+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-bfcc3fa87a3271a524c0",
@@ -980,10 +1040,9 @@
       "verification": "unverified_extraction",
       "status": "pending",
       "first_seen": "2026-10-29T09:27:14+00:00",
-      "last_seen": "2026-11-03T00:50:22+00:00",
+      "last_seen": "2026-11-30T08:20:47+00:00",
       "reviewed_at": "",
-      "review_note": "",
-      "not_observed_again": true
+      "review_note": ""
     },
     {
       "id": "review-09902daa3e90463a2938",
@@ -1000,7 +1059,8 @@
       "first_seen": "2026-11-23T01:25:13+00:00",
       "last_seen": "2026-11-29T07:26:08+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-0beda8180205d308a1bf",
@@ -1077,6 +1137,25 @@
       "not_observed_again": true
     },
     {
+      "id": "review-84d95d82360bb16d0c6a",
+      "media_id": "oneulschool",
+      "media_name": "오늘학교",
+      "field": "rates",
+      "added": [
+        "최소 집행금액: 300만원 (타 상품 결합 시 100만원"
+      ],
+      "no_longer_detected": [
+        "최소 집행 300만원"
+      ],
+      "source_url": "https://adrop.io/ko/adnote/kit/01KZQMA9GK8WM1RD2KX2710P0R",
+      "verification": "unverified_extraction",
+      "status": "pending",
+      "first_seen": "2026-11-30T08:20:47+00:00",
+      "last_seen": "2026-11-30T08:20:47+00:00",
+      "reviewed_at": "",
+      "review_note": ""
+    },
+    {
       "id": "review-9c699d09ad9c4d38a0b2",
       "media_id": "oneulschool",
       "media_name": "오늘학교",
@@ -1093,7 +1172,8 @@
       "first_seen": "2026-11-29T07:26:08+00:00",
       "last_seen": "2026-11-29T07:26:08+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-a036df3184bfdf4ff143",
@@ -1126,10 +1206,9 @@
       "verification": "unverified_extraction",
       "status": "pending",
       "first_seen": "2026-10-29T09:27:14+00:00",
-      "last_seen": "2026-11-24T01:23:15+00:00",
+      "last_seen": "2026-11-30T08:20:47+00:00",
       "reviewed_at": "",
-      "review_note": "",
-      "not_observed_again": true
+      "review_note": ""
     },
     {
       "id": "review-aa06c94597206cf98086",
@@ -1280,10 +1359,9 @@
       "verification": "unverified_extraction",
       "status": "pending",
       "first_seen": "2026-11-14T01:12:01+00:00",
-      "last_seen": "2026-11-14T01:12:01+00:00",
+      "last_seen": "2026-11-30T08:20:47+00:00",
       "reviewed_at": "",
-      "review_note": "",
-      "not_observed_again": true
+      "review_note": ""
     },
     {
       "id": "review-bcd5963fb65d1dd96e70",
@@ -1300,7 +1378,8 @@
       "first_seen": "2026-11-13T01:18:59+00:00",
       "last_seen": "2026-11-29T07:26:08+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-1acfbc0a48e066807db6",
@@ -1588,7 +1667,8 @@
       "first_seen": "2026-11-03T00:50:22+00:00",
       "last_seen": "2026-11-29T07:26:08+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-f393246848ec7a5517cd",
@@ -1735,7 +1815,8 @@
       "first_seen": "2026-11-29T07:26:08+00:00",
       "last_seen": "2026-11-29T07:26:08+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-ca37fc75e00380b12a32",
@@ -1754,6 +1835,25 @@
       "reviewed_at": "",
       "review_note": "",
       "not_observed_again": true
+    },
+    {
+      "id": "review-a025c0073726e85e9770",
+      "media_id": "kakaopay-ads",
+      "media_name": "카카오페이 광고",
+      "field": "rates",
+      "added": [
+        "CPA 22"
+      ],
+      "no_longer_detected": [
+        "CPA 34"
+      ],
+      "source_url": "https://ads.kakaopay.com/",
+      "verification": "unverified_extraction",
+      "status": "pending",
+      "first_seen": "2026-11-30T08:20:47+00:00",
+      "last_seen": "2026-11-30T08:20:47+00:00",
+      "reviewed_at": "",
+      "review_note": ""
     },
     {
       "id": "review-b9bef97a8c9fcc3d665e",
@@ -2035,6 +2135,23 @@
       "not_observed_again": true
     },
     {
+      "id": "review-6aabbb4737d1abda5411",
+      "media_id": "caredoc",
+      "media_name": "케어닥",
+      "field": "document_versions",
+      "added": [],
+      "no_longer_detected": [
+        "2026 1"
+      ],
+      "source_url": "https://adrop.io/ko/adnote/kit/01K7ZT568CGE31F2WY58DHKEGE",
+      "verification": "unverified_extraction",
+      "status": "pending",
+      "first_seen": "2026-11-30T08:20:47+00:00",
+      "last_seen": "2026-11-30T08:20:47+00:00",
+      "reviewed_at": "",
+      "review_note": ""
+    },
+    {
       "id": "review-918203f169292ba7ea24",
       "media_id": "caredoc",
       "media_name": "케어닥",
@@ -2103,7 +2220,8 @@
       "first_seen": "2026-11-29T07:26:08+00:00",
       "last_seen": "2026-11-29T07:26:08+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-71841d6b07b9194e1cff",
@@ -2247,7 +2365,8 @@
       "first_seen": "2026-11-29T07:26:08+00:00",
       "last_seen": "2026-11-29T07:26:08+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-085a26c6a8560c99953c",
@@ -2378,6 +2497,27 @@
       "reviewed_at": "",
       "review_note": "",
       "not_observed_again": true
+    },
+    {
+      "id": "review-4c72591815375787a757",
+      "media_id": "foodcon",
+      "media_name": "푸드콘",
+      "field": "rates",
+      "added": [
+        "최소 집행 (1달) | 3,600,000원",
+        "최소 집행 (2주) | 2,000,000원"
+      ],
+      "no_longer_detected": [
+        "최소 집행(1달) | 3,600,000원",
+        "최소 집행(2주) | 2,000,000원"
+      ],
+      "source_url": "https://adrop.io/ko/adnote/kit/01KRWW0HN9SSQ5C5RK40JG1HAW",
+      "verification": "unverified_extraction",
+      "status": "pending",
+      "first_seen": "2026-11-30T08:20:47+00:00",
+      "last_seen": "2026-11-30T08:20:47+00:00",
+      "reviewed_at": "",
+      "review_note": ""
     },
     {
       "id": "review-4f6345fa7c0ca5c83f15",
@@ -2726,6 +2866,24 @@
       "not_observed_again": true
     },
     {
+      "id": "review-0af2562fbac759c160b4",
+      "media_id": "plabfootball",
+      "media_name": "플랩풋볼",
+      "field": "rates",
+      "added": [
+        "CPM ₩3,000",
+        "CPM ₩7,000"
+      ],
+      "no_longer_detected": [],
+      "source_url": "https://adrop.io/ko/adnote/kit/01JQX9KW4NEXFYDW6KVQTAWHCT",
+      "verification": "unverified_extraction",
+      "status": "pending",
+      "first_seen": "2026-11-30T08:20:47+00:00",
+      "last_seen": "2026-11-30T08:20:47+00:00",
+      "reviewed_at": "",
+      "review_note": ""
+    },
+    {
       "id": "review-811739ac59f7cd3ecba8",
       "media_id": "plabfootball",
       "media_name": "플랩풋볼",
@@ -2903,24 +3061,25 @@
       "first_seen": "2026-11-01T01:17:41+00:00",
       "last_seen": "2026-11-29T07:26:08+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
-      "id": "review-e7fb4de5ae79b3726c24",
-      "media_id": "hello100",
-      "media_name": "헬로100",
-      "field": "document_versions",
-      "added": [],
-      "no_longer_detected": [
-        "2026.08"
+      "id": "review-cf767b95d9e60a17f623",
+      "media_id": "foodcon",
+      "media_name": "푸드콘",
+      "field": "contacts",
+      "added": [
+        "contact@adrop.io"
       ],
-      "source_url": "https://adrop.io/ko/adnote/kit/01KK8SKD96VDMK7PYA64BZDNKS",
+      "no_longer_detected": [],
+      "source_url": "https://adrop.io/ko/adnote/kit/01KRWW0HN9SSQ5C5RK40JG1HAW",
       "verification": "unverified_extraction",
-      "status": "deferred",
-      "first_seen": "2026-11-29T07:26:08+00:00",
-      "last_seen": "2026-11-29T07:26:08+00:00",
+      "status": "reviewed",
+      "first_seen": "2026-11-30T08:20:47+00:00",
+      "last_seen": "2026-11-30T08:20:47+00:00",
       "reviewed_at": "2026-11-03T09:47:23+09:00",
-      "review_note": "애드노트 제3자 소개서에서 확인한 추출 후보. 공식 매체 원본의 신규 상품·단가·버전 변경으로 입증되지 않아 현재 카탈로그 유지, 원매체 확인 시 갱신."
+      "review_note": "contact@adrop.io는 중개 플랫폼의 대표 문의처로 매체 직접 광고 담당자 주소가 아님. 원매체 연락처의 추가·삭제 근거가 없어 카탈로그 변경 없음."
     }
   ]
 }
