@@ -4696,5 +4696,58 @@
     "short": "W",
     "bg": "#edf9f1",
     "fg": "#317a56"
+  },
+  {
+    "deckType": "guide",
+    "deckLabel": "공식 광고상품 안내",
+    "contactType": "email",
+    "verified": "2026-12-03",
+    "custom": false,
+    "bg": "#e8f4ff",
+    "fg": "#1774c9",
+    "id": "betterside",
+    "name": "Better Side",
+    "subtitle": "아파트 분석 플랫폼",
+    "category": "부동산",
+    "summary": "청약 일정 및 청약 단지 화면 분양 광고",
+    "products": [
+      "분양 광고"
+    ],
+    "target": "아파트 청약·주거 탐색 이용자",
+    "deckUrl": "https://betterside.kr/business",
+    "contact": "support@betterside.kr",
+    "contactUrl": "https://betterside.kr/business",
+    "website": "https://betterside.kr/",
+    "source": "Better Side 공식 광고·제휴 페이지",
+    "note": "금융상품·투자 광고 및 유료 분석 리포트 불가. 단가·발행일·앱 ID 미확인.",
+    "short": "B"
+  },
+  {
+    "deckType": "guide",
+    "deckLabel": "공식 광고상품 안내",
+    "contactType": "email",
+    "verified": "2026-12-03",
+    "custom": false,
+    "bg": "#e8f4ff",
+    "fg": "#1774c9",
+    "id": "guneads",
+    "name": "GUNE Ads",
+    "subtitle": "직업군 앱 광고 네트워크",
+    "category": "B2B·직장인",
+    "summary": "식단표 및 현장 업무 앱 네트워크 광고",
+    "products": [
+      "스플래시",
+      "바텀시트",
+      "삽입 광고",
+      "카드 광고"
+    ],
+    "target": "기업 임직원, 제조업 근로자, 의료진, 배달·화물 기사",
+    "deckUrl": "https://biz.gune.kr/",
+    "contact": "admin@workersnote.com",
+    "contactUrl": "https://biz.gune.kr/",
+    "website": "https://biz.gune.kr/",
+    "source": "GUNE Ads 공식 광고 플랫폼",
+    "note": "공식 안내 29개 앱을 네트워크 1개로 집계. 단가·발행일·개별 앱 ID 미확인.",
+    "short": "G"
   }
 ]
