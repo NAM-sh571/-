@@ -4749,5 +4749,60 @@
     "source": "GUNE Ads 공식 광고 플랫폼",
     "note": "공식 안내 29개 앱을 네트워크 1개로 집계. 단가·발행일·개별 앱 ID 미확인.",
     "short": "G"
+  },
+  {
+    "verified": "2026-12-05",
+    "custom": false,
+    "bg": "#e8f4ff",
+    "fg": "#1774c9",
+    "id": "pluglink",
+    "name": "플러그링크",
+    "subtitle": "Pluglink · 전기차 충전",
+    "category": "모빌리티",
+    "summary": "전기차 충전 앱 및 충전기 광고",
+    "products": [
+      "메인 팝업 배너",
+      "충전 화면 띠배너",
+      "충전기 광고"
+    ],
+    "target": "전기차 이용자 및 공동주택 입주민",
+    "deckType": "direct",
+    "deckUrl": "https://pluglink.kr/wp/wp-content/uploads/2024/11/%E1%84%91%E1%85%B3%E1%86%AF%E1%84%85%E1%85%A5%E1%84%80%E1%85%B3%E1%84%85%E1%85%B5%E1%86%BC%E1%84%8F%E1%85%B3%E1%84%80%E1%85%AA%E1%86%BC%E1%84%80%E1%85%A9%E1%84%86%E1%85%A2%E1%84%8E%E1%85%A6-%E1%84%89%E1%85%A9%E1%84%80%E1%85%A2%E1%84%89%E1%85%A5_%E1%84%83%E1%85%A1%E1%86%AB%E1%84%80%E1%85%A1%E1%84%86%E1%85%AE_241025.pdf",
+    "deckLabel": "공식 광고소개서 (2024.10)",
+    "contactType": "email",
+    "contact": "sales@pluglink.kr",
+    "contactUrl": "https://pluglink.kr/",
+    "website": "https://pluglink.kr/",
+    "source": "주식회사 플러그링크 공식 PDF 및 홈페이지",
+    "note": "공식 PDF 2024.10; 2026.11~12 오픈애즈 판매 안내 확인. 이메일은 일반 영업·협력 문의이며 광고 전담 연락처, 최신 단가 및 앱 ID 미확인. https://www.openads.co.kr/item/itemDetail?itemId=1245",
+    "short": "P"
+  },
+  {
+    "verified": "2026-12-05",
+    "custom": false,
+    "bg": "#e8f4ff",
+    "fg": "#1774c9",
+    "id": "daboda",
+    "name": "다보다",
+    "subtitle": "DABODA · 분양 정보 플랫폼",
+    "category": "부동산",
+    "summary": "분양단지 광고 및 유료 홍보관·라이브 상품",
+    "products": [
+      "분양단지 광고",
+      "홍보관",
+      "라이브 방송",
+      "우선 노출"
+    ],
+    "target": "부동산 분양 관심 고객",
+    "deckType": "guide",
+    "deckUrl": "https://daboda.ai/daboda-partnership",
+    "deckLabel": "공식 광고·제휴 안내",
+    "contactType": "form",
+    "contact": "1660-0487",
+    "contactUrl": "https://daboda.ai/daboda-partnership",
+    "website": "https://daboda.ai/",
+    "source": "주식회사 다보다 공식 광고·제휴 및 요금 안내",
+    "note": "홍보관·라이브 유료, 상담 견적. 우선 노출 2주 55,000원 공식 요금 안내 기준(https://plus.daboda.ai/daboda-pricing). 동일 운영사 다보다플러스 별도 집계 제외. PDF·발행일·앱 ID 미확인.",
+    "short": "다"
   }
 ]
