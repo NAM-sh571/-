@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T11:44:27+00:00",
+  "generated_at": "2026-12-17T05:50:55+00:00",
   "disclaimer": "자동 추출값은 미검증 후보로, 기존 매체 DB를 수정하지 않습니다.",
   "summary": {
     "total": 228,
-    "pending": 227,
-    "reviewed": 1
+    "pending": 228,
+    "reviewed": 0
   },
   "items": [
     {
@@ -202,7 +202,8 @@
       "first_seen": "2026-11-22T01:18:45+00:00",
       "last_seen": "2026-12-16T11:44:27+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-adaca9a46a37c4612d93",
@@ -419,10 +420,9 @@
       "verification": "unverified_extraction",
       "status": "pending",
       "first_seen": "2026-11-07T01:08:19+00:00",
-      "last_seen": "2026-12-09T11:20:07+00:00",
+      "last_seen": "2026-12-17T05:50:55+00:00",
       "reviewed_at": "",
-      "review_note": "",
-      "not_observed_again": true
+      "review_note": ""
     },
     {
       "id": "review-63f53cbfdfbda256a7ca",
@@ -475,7 +475,8 @@
       "first_seen": "2026-11-03T00:50:22+00:00",
       "last_seen": "2026-12-16T11:44:27+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-adfa045e6b486cbf91bc",
@@ -544,10 +545,9 @@
       "verification": "unverified_extraction",
       "status": "pending",
       "first_seen": "2026-10-30T01:08:16+00:00",
-      "last_seen": "2026-12-10T14:27:49+00:00",
+      "last_seen": "2026-12-17T05:50:55+00:00",
       "reviewed_at": "",
-      "review_note": "",
-      "not_observed_again": true
+      "review_note": ""
     },
     {
       "id": "review-297b8f06243b9e4f12d8",
@@ -562,10 +562,9 @@
       "verification": "unverified_extraction",
       "status": "pending",
       "first_seen": "2026-11-21T01:22:20+00:00",
-      "last_seen": "2026-11-21T01:22:20+00:00",
+      "last_seen": "2026-12-17T05:50:55+00:00",
       "reviewed_at": "",
-      "review_note": "",
-      "not_observed_again": true
+      "review_note": ""
     },
     {
       "id": "review-300c277d2140dbb33542",
@@ -580,10 +579,9 @@
       "verification": "unverified_extraction",
       "status": "pending",
       "first_seen": "2026-11-01T01:17:41+00:00",
-      "last_seen": "2026-12-12T14:46:31+00:00",
+      "last_seen": "2026-12-17T05:50:55+00:00",
       "reviewed_at": "",
-      "review_note": "",
-      "not_observed_again": true
+      "review_note": ""
     },
     {
       "id": "review-4606e272aec90685560c",
@@ -765,7 +763,8 @@
       "first_seen": "2026-11-09T01:17:54+00:00",
       "last_seen": "2026-12-16T11:44:27+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-1ba30d4e7d4994eba57e",
@@ -780,10 +779,9 @@
       "verification": "unverified_extraction",
       "status": "pending",
       "first_seen": "2026-10-29T09:27:14+00:00",
-      "last_seen": "2026-12-14T14:02:00+00:00",
+      "last_seen": "2026-12-17T05:50:55+00:00",
       "reviewed_at": "",
-      "review_note": "",
-      "not_observed_again": true
+      "review_note": ""
     },
     {
       "id": "review-fdd3d9eab1fdfc99b4d2",
@@ -800,7 +798,8 @@
       "first_seen": "2026-11-06T01:19:13+00:00",
       "last_seen": "2026-12-16T11:44:27+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-0bdeba7843211f847b31",
@@ -1071,10 +1070,9 @@
       "verification": "unverified_extraction",
       "status": "pending",
       "first_seen": "2026-11-10T00:18:39+00:00",
-      "last_seen": "2026-11-28T07:47:30+00:00",
+      "last_seen": "2026-12-17T05:50:55+00:00",
       "reviewed_at": "",
-      "review_note": "",
-      "not_observed_again": true
+      "review_note": ""
     },
     {
       "id": "review-878cdce1f3c7f1be601b",
@@ -1144,10 +1142,9 @@
       "verification": "unverified_extraction",
       "status": "pending",
       "first_seen": "2026-11-08T01:14:14+00:00",
-      "last_seen": "2026-11-29T07:26:08+00:00",
+      "last_seen": "2026-12-17T05:50:55+00:00",
       "reviewed_at": "",
-      "review_note": "",
-      "not_observed_again": true
+      "review_note": ""
     },
     {
       "id": "review-bfcc3fa87a3271a524c0",
@@ -2035,7 +2032,8 @@
       "first_seen": "2026-11-20T01:17:25+00:00",
       "last_seen": "2026-12-16T11:44:27+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-622fa664dd9fa2af2d13",
@@ -2086,10 +2084,9 @@
       "verification": "unverified_extraction",
       "status": "pending",
       "first_seen": "2026-11-22T01:18:45+00:00",
-      "last_seen": "2026-12-10T14:27:49+00:00",
+      "last_seen": "2026-12-17T05:50:55+00:00",
       "reviewed_at": "",
-      "review_note": "",
-      "not_observed_again": true
+      "review_note": ""
     },
     {
       "id": "review-36add5bdbed31aad9fad",
@@ -2402,6 +2399,26 @@
       "not_observed_again": true
     },
     {
+      "id": "review-1d4fcc1dc867e3b48c2b",
+      "media_id": "kakaovx",
+      "media_name": "카카오 VX",
+      "field": "rates",
+      "added": [
+        "100원/건",
+        "3,000만원/월",
+        "50원/건",
+        "70원/건"
+      ],
+      "no_longer_detected": [],
+      "source_url": "https://adrop.io/ko/adnote/kit/01KBCC3TMPBR73ETHYK0QA5SG7",
+      "verification": "unverified_extraction",
+      "status": "pending",
+      "first_seen": "2026-12-17T05:50:55+00:00",
+      "last_seen": "2026-12-17T05:50:55+00:00",
+      "reviewed_at": "",
+      "review_note": ""
+    },
+    {
       "id": "review-1d519d1d89494b949fcc",
       "media_id": "kakaovx",
       "media_name": "카카오 VX",
@@ -2435,10 +2452,9 @@
       "verification": "unverified_extraction",
       "status": "pending",
       "first_seen": "2026-11-12T01:22:56+00:00",
-      "last_seen": "2026-12-08T10:55:11+00:00",
+      "last_seen": "2026-12-17T05:50:55+00:00",
       "reviewed_at": "",
-      "review_note": "",
-      "not_observed_again": true
+      "review_note": ""
     },
     {
       "id": "review-39f1f3ed5e23632770eb",
@@ -2755,10 +2771,9 @@
       "verification": "unverified_extraction",
       "status": "pending",
       "first_seen": "2026-11-03T00:50:22+00:00",
-      "last_seen": "2026-12-15T19:31:58+00:00",
+      "last_seen": "2026-12-17T05:50:55+00:00",
       "reviewed_at": "",
-      "review_note": "",
-      "not_observed_again": true
+      "review_note": ""
     },
     {
       "id": "review-5e60b0fa00ba1a2ded38",
@@ -2944,7 +2959,8 @@
       "first_seen": "2026-11-03T00:50:22+00:00",
       "last_seen": "2026-12-16T11:44:27+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-4d8a9fe902ce0901b383",
@@ -2981,7 +2997,8 @@
       "first_seen": "2026-11-30T08:20:47+00:00",
       "last_seen": "2026-12-16T11:44:27+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-918203f169292ba7ea24",
@@ -2996,10 +3013,9 @@
       "verification": "unverified_extraction",
       "status": "pending",
       "first_seen": "2026-11-01T01:17:41+00:00",
-      "last_seen": "2026-12-15T23:45:06+00:00",
+      "last_seen": "2026-12-17T05:50:55+00:00",
       "reviewed_at": "",
-      "review_note": "",
-      "not_observed_again": true
+      "review_note": ""
     },
     {
       "id": "review-c139a28a48176c859d50",
@@ -3332,7 +3348,8 @@
       "first_seen": "2026-10-29T01:05:21+00:00",
       "last_seen": "2026-12-16T11:44:27+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-0e98c9e353940766780a",
@@ -3689,7 +3706,8 @@
       "first_seen": "2026-12-16T11:44:27+00:00",
       "last_seen": "2026-12-16T11:44:27+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-7c99d64a5422b71fbf40",
@@ -4085,7 +4103,8 @@
       "first_seen": "2026-10-29T01:05:21+00:00",
       "last_seen": "2026-12-16T11:44:27+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-c9a208315386245d12c8",
@@ -4232,7 +4251,8 @@
       "first_seen": "2026-12-16T11:44:27+00:00",
       "last_seen": "2026-12-16T11:44:27+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-7560f4db770eebe9a048",
@@ -4377,23 +4397,6 @@
       "reviewed_at": "",
       "review_note": "",
       "not_observed_again": true
-    },
-    {
-      "id": "review-dde5856d1b83c5846539",
-      "media_id": "hello100",
-      "media_name": "헬로100",
-      "field": "contacts",
-      "added": [
-        "contact@adrop.io"
-      ],
-      "no_longer_detected": [],
-      "source_url": "https://adrop.io/ko/adnote/kit/01KK8SKD96VDMK7PYA64BZDNKS",
-      "verification": "unverified_extraction",
-      "status": "reviewed",
-      "first_seen": "2026-12-16T11:44:27+00:00",
-      "last_seen": "2026-12-16T11:44:27+00:00",
-      "reviewed_at": "2026-11-03T09:47:23+09:00",
-      "review_note": "contact@adrop.io는 중개 플랫폼의 대표 문의처로 매체 직접 광고 담당자 주소가 아님. 원매체 연락처의 추가·삭제 근거가 없어 카탈로그 변경 없음."
     }
   ]
 }
