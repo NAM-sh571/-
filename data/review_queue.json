@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T05:10:18+00:00",
+  "generated_at": "2026-12-20T04:58:12+00:00",
   "disclaimer": "자동 추출값은 미검증 후보로, 기존 매체 DB를 수정하지 않습니다.",
   "summary": {
-    "total": 235,
-    "pending": 233,
-    "reviewed": 2
+    "total": 236,
+    "pending": 235,
+    "reviewed": 1
   },
   "items": [
     {
@@ -23,7 +23,8 @@
       "first_seen": "2026-11-06T01:19:13+00:00",
       "last_seen": "2026-12-19T05:10:18+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-30b94d1221d60cc88274",
@@ -42,10 +43,9 @@
       "verification": "unverified_extraction",
       "status": "pending",
       "first_seen": "2026-12-13T13:27:12+00:00",
-      "last_seen": "2026-12-13T13:27:12+00:00",
+      "last_seen": "2026-12-20T04:58:12+00:00",
       "reviewed_at": "",
-      "review_note": "",
-      "not_observed_again": true
+      "review_note": ""
     },
     {
       "id": "review-3596d9b1799a7cb2332c",
@@ -161,10 +161,9 @@
       "verification": "unverified_extraction",
       "status": "pending",
       "first_seen": "2026-11-08T01:14:14+00:00",
-      "last_seen": "2026-12-12T14:46:31+00:00",
+      "last_seen": "2026-12-20T04:58:12+00:00",
       "reviewed_at": "",
-      "review_note": "",
-      "not_observed_again": true
+      "review_note": ""
     },
     {
       "id": "review-8a8f42b221dcdd15dccd",
@@ -286,7 +285,8 @@
       "first_seen": "2026-11-19T01:23:52+00:00",
       "last_seen": "2026-12-19T05:10:18+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-ed86b42705261adc3c26",
@@ -763,10 +763,9 @@
       "verification": "unverified_extraction",
       "status": "pending",
       "first_seen": "2026-11-08T01:14:14+00:00",
-      "last_seen": "2026-12-15T19:31:58+00:00",
+      "last_seen": "2026-12-20T04:58:12+00:00",
       "reviewed_at": "",
-      "review_note": "",
-      "not_observed_again": true
+      "review_note": ""
     },
     {
       "id": "review-66bc9bd1bc7b612bb54f",
@@ -801,7 +800,8 @@
       "first_seen": "2026-10-29T09:27:14+00:00",
       "last_seen": "2026-12-19T05:10:18+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-fdd3d9eab1fdfc99b4d2",
@@ -997,10 +997,9 @@
       "verification": "unverified_extraction",
       "status": "pending",
       "first_seen": "2026-11-19T01:23:52+00:00",
-      "last_seen": "2026-12-05T07:44:26+00:00",
+      "last_seen": "2026-12-20T04:58:12+00:00",
       "reviewed_at": "",
-      "review_note": "",
-      "not_observed_again": true
+      "review_note": ""
     },
     {
       "id": "review-eeba9a8b30fc86260bfb",
@@ -1827,6 +1826,25 @@
       "not_observed_again": true
     },
     {
+      "id": "review-d74523a0c0a5c5295a5e",
+      "media_id": "oneulschool",
+      "media_name": "오늘학교",
+      "field": "rates",
+      "added": [
+        "최소 집행 금액: 300만원 (타 상품 결합 시 100만원"
+      ],
+      "no_longer_detected": [
+        "최소 집행 금액: 단독 집행 시 300만원, 결합 시 100만원"
+      ],
+      "source_url": "https://adrop.io/ko/adnote/kit/01KZQMA9GK8WM1RD2KX2710P0R",
+      "verification": "unverified_extraction",
+      "status": "pending",
+      "first_seen": "2026-12-20T04:58:12+00:00",
+      "last_seen": "2026-12-20T04:58:12+00:00",
+      "reviewed_at": "",
+      "review_note": ""
+    },
+    {
       "id": "review-e1fab838f141d22597b1",
       "media_id": "oneulschool",
       "media_name": "오늘학교",
@@ -2126,7 +2144,8 @@
       "first_seen": "2026-11-22T01:18:45+00:00",
       "last_seen": "2026-12-19T05:10:18+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-36add5bdbed31aad9fad",
@@ -2249,10 +2268,9 @@
       "verification": "unverified_extraction",
       "status": "pending",
       "first_seen": "2026-11-03T00:50:22+00:00",
-      "last_seen": "2026-12-01T16:03:18+00:00",
+      "last_seen": "2026-12-20T04:58:12+00:00",
       "reviewed_at": "",
-      "review_note": "",
-      "not_observed_again": true
+      "review_note": ""
     },
     {
       "id": "review-392600fb4fdf5c6cf5dd",
@@ -2340,10 +2358,9 @@
       "verification": "unverified_extraction",
       "status": "pending",
       "first_seen": "2026-11-03T00:50:22+00:00",
-      "last_seen": "2026-12-09T11:20:07+00:00",
+      "last_seen": "2026-12-20T04:58:12+00:00",
       "reviewed_at": "",
-      "review_note": "",
-      "not_observed_again": true
+      "review_note": ""
     },
     {
       "id": "review-f393246848ec7a5517cd",
@@ -2397,7 +2414,8 @@
       "first_seen": "2026-11-18T01:27:03+00:00",
       "last_seen": "2026-12-19T05:10:18+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-0c61bafdee1130add252",
@@ -2800,7 +2818,8 @@
       "first_seen": "2026-10-29T01:05:21+00:00",
       "last_seen": "2026-12-19T05:10:18+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-3276b1d77f9a0fde1853",
@@ -2833,10 +2852,9 @@
       "verification": "unverified_extraction",
       "status": "pending",
       "first_seen": "2026-11-03T00:50:22+00:00",
-      "last_seen": "2026-12-17T05:50:55+00:00",
+      "last_seen": "2026-12-20T04:58:12+00:00",
       "reviewed_at": "",
-      "review_note": "",
-      "not_observed_again": true
+      "review_note": ""
     },
     {
       "id": "review-5e60b0fa00ba1a2ded38",
@@ -3222,7 +3240,8 @@
       "first_seen": "2026-10-29T01:05:21+00:00",
       "last_seen": "2026-12-19T05:10:18+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-dc0c72478f91e304715d",
@@ -3565,7 +3584,8 @@
       "first_seen": "2026-12-19T05:10:18+00:00",
       "last_seen": "2026-12-19T05:10:18+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-3ea89e0b03cc8a8ae4fc",
@@ -4116,6 +4136,23 @@
       "not_observed_again": true
     },
     {
+      "id": "review-e11a31b26ae101dd18cd",
+      "media_id": "foodcon",
+      "media_name": "푸드콘",
+      "field": "rates",
+      "added": [
+        "최소 집행 기간 / 금액 | 2주 / 2,000,000원"
+      ],
+      "no_longer_detected": [],
+      "source_url": "https://adrop.io/ko/adnote/kit/01KRWW0HN9SSQ5C5RK40JG1HAW",
+      "verification": "unverified_extraction",
+      "status": "pending",
+      "first_seen": "2026-12-20T04:58:12+00:00",
+      "last_seen": "2026-12-20T04:58:12+00:00",
+      "reviewed_at": "",
+      "review_note": ""
+    },
+    {
       "id": "review-e18a4a022a1d34e762dd",
       "media_id": "foodcon",
       "media_name": "푸드콘",
@@ -4210,10 +4247,9 @@
       "verification": "unverified_extraction",
       "status": "pending",
       "first_seen": "2026-10-29T01:05:21+00:00",
-      "last_seen": "2026-12-16T11:44:27+00:00",
+      "last_seen": "2026-12-20T04:58:12+00:00",
       "reviewed_at": "",
-      "review_note": "",
-      "not_observed_again": true
+      "review_note": ""
     },
     {
       "id": "review-c9a208315386245d12c8",
@@ -4508,39 +4544,21 @@
       "not_observed_again": true
     },
     {
-      "id": "review-e93f709c5c9f2e18e247",
-      "media_id": "act",
-      "media_name": "액트 ACT",
-      "field": "document_versions",
+      "id": "review-f8c065accb7cb1dfc43e",
+      "media_id": "oneulschool",
+      "media_name": "오늘학교",
+      "field": "contacts",
       "added": [
-        "2025.07"
+        "contact@adrop.io"
       ],
       "no_longer_detected": [],
-      "source_url": "https://adrop.io/ko/adnote/kit/01K4KWCD6A12C09DG0W161GM6Q",
+      "source_url": "https://adrop.io/ko/adnote/kit/01KZQMA9GK8WM1RD2KX2710P0R",
       "verification": "unverified_extraction",
-      "status": "deferred",
-      "first_seen": "2026-12-19T05:10:18+00:00",
-      "last_seen": "2026-12-19T05:10:18+00:00",
+      "status": "reviewed",
+      "first_seen": "2026-12-20T04:58:12+00:00",
+      "last_seen": "2026-12-20T04:58:12+00:00",
       "reviewed_at": "2026-11-03T09:47:23+09:00",
-      "review_note": "애드노트 제3자 소개서에서 확인한 추출 후보. 공식 매체 원본의 신규 상품·단가·버전 변경으로 입증되지 않아 현재 카탈로그 유지, 원매체 확인 시 갱신."
-    },
-    {
-      "id": "review-3aacf0e475c1f7f65302",
-      "media_id": "cardoc",
-      "media_name": "카닥",
-      "field": "products",
-      "added": [
-        "네이티브",
-        "동영상"
-      ],
-      "no_longer_detected": [],
-      "source_url": "https://adrop.io/ko/adnote/kit/01KKAPCAKVDMT68576G9Q8GY1H",
-      "verification": "unverified_extraction",
-      "status": "deferred",
-      "first_seen": "2026-12-19T05:10:18+00:00",
-      "last_seen": "2026-12-19T05:10:18+00:00",
-      "reviewed_at": "2026-11-03T09:47:23+09:00",
-      "review_note": "애드노트 제3자 소개서에서 확인한 추출 후보. 공식 매체 원본의 신규 상품·단가·버전 변경으로 입증되지 않아 현재 카탈로그 유지, 원매체 확인 시 갱신."
+      "review_note": "contact@adrop.io는 중개 플랫폼의 대표 문의처로 매체 직접 광고 담당자 주소가 아님. 원매체 연락처의 추가·삭제 근거가 없어 카탈로그 변경 없음."
     }
   ]
 }
