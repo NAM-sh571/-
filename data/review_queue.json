@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T05:43:27+00:00",
+  "generated_at": "2026-12-29T07:04:33+00:00",
   "disclaimer": "자동 추출값은 미검증 후보로, 기존 매체 DB를 수정하지 않습니다.",
   "summary": {
-    "total": 246,
-    "pending": 246,
+    "total": 247,
+    "pending": 247,
     "reviewed": 0
   },
   "items": [
@@ -3410,6 +3410,25 @@
       "not_observed_again": true
     },
     {
+      "id": "review-3364ac768a1384563e88",
+      "media_id": "tripways",
+      "media_name": "트립웨이즈",
+      "field": "document_versions",
+      "added": [
+        "2026-12-29"
+      ],
+      "no_longer_detected": [
+        "2026-12-27"
+      ],
+      "source_url": "https://www.trip-ways.com/advertise",
+      "verification": "unverified_extraction",
+      "status": "pending",
+      "first_seen": "2026-12-29T07:04:33+00:00",
+      "last_seen": "2026-12-29T07:04:33+00:00",
+      "reviewed_at": "",
+      "review_note": ""
+    },
+    {
       "id": "review-9e14008a039537e52927",
       "media_id": "tripways",
       "media_name": "트립웨이즈",
@@ -3466,7 +3485,8 @@
       "first_seen": "2026-12-27T05:43:27+00:00",
       "last_seen": "2026-12-27T05:43:27+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-0f2164619edfbb041caf",
