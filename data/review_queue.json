@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T07:04:33+00:00",
+  "generated_at": "2026-12-30T06:23:16+00:00",
   "disclaimer": "자동 추출값은 미검증 후보로, 기존 매체 DB를 수정하지 않습니다.",
   "summary": {
-    "total": 247,
-    "pending": 247,
+    "total": 249,
+    "pending": 249,
     "reviewed": 0
   },
   "items": [
@@ -2817,6 +2817,25 @@
       "not_observed_again": true
     },
     {
+      "id": "review-778ee0c1127b1b92c29a",
+      "media_id": "kakaopay-ads",
+      "media_name": "카카오페이 광고",
+      "field": "pdf_links",
+      "added": [
+        "https://common.kakaopaycdn.com/kakaopay-ad-adbiz/AD_PRODUCT_BROCHURE/2027%201Q_kakaopay_AD_product.pdf"
+      ],
+      "no_longer_detected": [
+        "https://common.kakaopaycdn.com/kakaopay-ad-adbiz/AD_PRODUCT_BROCHURE/2026%204Q_kakaopay_AD_product_v1.1.pdf"
+      ],
+      "source_url": "https://ads.kakaopay.com/",
+      "verification": "unverified_extraction",
+      "status": "pending",
+      "first_seen": "2026-12-30T06:23:16+00:00",
+      "last_seen": "2026-12-30T06:23:16+00:00",
+      "reviewed_at": "",
+      "review_note": ""
+    },
+    {
       "id": "review-a025c0073726e85e9770",
       "media_id": "kakaopay-ads",
       "media_name": "카카오페이 광고",
@@ -3186,10 +3205,9 @@
       "verification": "unverified_extraction",
       "status": "pending",
       "first_seen": "2026-11-01T01:17:41+00:00",
-      "last_seen": "2026-12-17T05:50:55+00:00",
+      "last_seen": "2026-12-30T06:23:16+00:00",
       "reviewed_at": "",
-      "review_note": "",
-      "not_observed_again": true
+      "review_note": ""
     },
     {
       "id": "review-c139a28a48176c859d50",
@@ -3204,10 +3222,9 @@
       "verification": "unverified_extraction",
       "status": "pending",
       "first_seen": "2026-11-26T01:27:56+00:00",
-      "last_seen": "2026-12-15T23:45:06+00:00",
+      "last_seen": "2026-12-30T06:23:16+00:00",
       "reviewed_at": "",
-      "review_note": "",
-      "not_observed_again": true
+      "review_note": ""
     },
     {
       "id": "review-1a6bac97383b3fcb2c73",
@@ -3426,7 +3443,8 @@
       "first_seen": "2026-12-29T07:04:33+00:00",
       "last_seen": "2026-12-29T07:04:33+00:00",
       "reviewed_at": "",
-      "review_note": ""
+      "review_note": "",
+      "not_observed_again": true
     },
     {
       "id": "review-9e14008a039537e52927",
@@ -3467,6 +3485,25 @@
       "reviewed_at": "",
       "review_note": "",
       "not_observed_again": true
+    },
+    {
+      "id": "review-d2ab349467a79ee0875a",
+      "media_id": "tripways",
+      "media_name": "트립웨이즈",
+      "field": "document_versions",
+      "added": [
+        "2026-12-30"
+      ],
+      "no_longer_detected": [
+        "2026-12-29"
+      ],
+      "source_url": "https://www.trip-ways.com/advertise",
+      "verification": "unverified_extraction",
+      "status": "pending",
+      "first_seen": "2026-12-30T06:23:16+00:00",
+      "last_seen": "2026-12-30T06:23:16+00:00",
+      "reviewed_at": "",
+      "review_note": ""
     },
     {
       "id": "review-e3dacfee948e110cd3cf",
